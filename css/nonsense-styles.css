@@ -1,0 +1,62 @@
+/* Universal Selector*/
+* {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+/* Type Selectors */
+
+body {
+    color: darkolivegreen;
+    background-color: rebeccapurple;
+    font-size: 100%;
+    margin-left: 2em;
+}	
+
+h1 {
+	padding-top: .25em;
+}
+
+img {
+	float: left;
+	margin-right: 1em;
+}
+
+main {
+	clear: left;
+    text-decoration: underline;
+}
+
+/* nav menu */
+nav {
+    background-color: black;
+}
+
+ul {
+    display: flex;
+    list-style-type: none; 
+}
+
+ul > li { 
+    padding: .5em 1em; 
+}
+
+a {
+    text-decoration: none;
+}
+
+/* Box with border style */
+ol {
+	border: 1px solid black;
+	width: 80%;
+	margin: auto;
+}
+
+ol > li { 
+	font-size: 150%;
+	text-align: center;
+	background-color: teal;
+	width: 100%;
+	border: 2px dotted red;
+    padding: 1em;
+	box-sizing: border-box;
+}

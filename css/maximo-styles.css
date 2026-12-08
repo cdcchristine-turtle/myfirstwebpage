@@ -1,6 +1,7 @@
 /* Universal Selector */
 * {
     font-family: Verdana, Geneva, Tahoma, sans-serif;
+    box-sizing: border-box;
 }
 
 /* Class Selector */
@@ -9,8 +10,31 @@
 }
 
 /* Type Selector*/ 
+header {
+    background-color: aliceblue;
+    text-align: center;
+    padding-top: 1em;
+}
+
 h1 {
     font-size: 1.5em;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    direction: row;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: aliceblue;
+}
+
+nav .button {
+    display: inline;
+    margin: 2em;
+    border: 1px solid darkblue;
+    padding: 10px 3em;
 }
 
 h2 {
@@ -21,16 +45,22 @@ h2 {
     color: darkslategray;
 }
 
+main {
+    display: flex;
+    flex-direction: row;
+
+}
+
 main > section1 {
     color: darkblue;
+    flex: 1;
+    padding: 2em 4em;
 }
 
 main > section2 {
     color: black;
-}
-
-header {
-    background-color: burlywood;
+    flex: 1;
+    padding: 2em 4em;
 }
 
 /* ID selector */
